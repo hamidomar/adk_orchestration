@@ -1,0 +1,17 @@
+# Google ADK Agent Orchestrator Dependencies
+# ==========================================
+
+# Google Agent Development Kit
+google-adk>=0.3.0
+
+# LiteLLM for OpenAI compatibility
+litellm>=1.0.0
+
+# OpenAI client (used by LiteLLM under the hood)
+openai>=1.0.0
+
+# E2B Code Interpreter for sandboxed execution
+e2b-code-interpreter>=0.0.10
+
+# Environment variable support
+python-dotenv>=1.0.0
